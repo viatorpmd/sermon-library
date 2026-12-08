@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sermon Library · Christ’s Church of Starke</title>
+<meta name="description" content="Search, read and listen to messages preached at Christ’s Church of Starke.">
+<link rel="stylesheet" href="app.css?v=2026-12-08T124136">
+</head>
+<body>
+<a class="skip" href="#view">Skip to the page</a>
+<header id="top">
+  <div class="bar">
+    <a id="brand" href="#/">Sermon Library<small>Christ’s Church of Starke</small></a>
+    <form id="searchForm" role="search" autocomplete="off">
+      <input id="q" type="search" maxlength="200" placeholder="A word, a name or a Bible passage" aria-label="Search the messages" spellcheck="false" enterkeyhint="search">
+      <button type="submit">Search</button>
+    </form>
+    <nav id="nav" aria-label="Sections">
+      <a href="#/messages" data-nav="messages">Messages</a>
+      <a href="#/bible" data-nav="bible">Bible</a>
+      <a href="#/subjects" data-nav="subjects">Subjects</a>
+      <a href="#/help" data-nav="help">How to use</a>
+    </nav>
+  </div>
+</header>
+<main id="view" tabindex="-1"><p class="wait">Opening the library…</p></main>
+<footer id="foot">
+  <p>The text of each message was made from its recording and checked. Where the text and the recording differ, the recording is right.
+  Scripture is quoted from the King James Version.</p>
+  <p><a id="churchLink" href="#" rel="noopener">Christ’s Church of Starke</a> · <a href="#/help">How to use this library</a></p>
+</footer>
+<div id="player" hidden>
+  <div class="pTop">
+    <a id="pWhat" href="#/"></a>
+    <label class="pFollow" title="Keep the page on the paragraph being spoken"><input id="pFollow" type="checkbox" checked> Follow<span> along</span></label>
+    <select id="pRate" aria-label="Speed" title="Speed">
+      <option value="0.8">Slower</option><option value="1" selected>Normal speed</option><option value="1.25">Faster</option><option value="1.5">Fastest</option>
+    </select>
+    <button id="pClose" aria-label="Stop and close the player" title="Stop and close the player">✕</button>
+  </div>
+  <div class="pRow">
+    <button id="pBack" aria-label="Back 15 seconds" title="Back 15 seconds">−15<span> sec</span></button>
+    <button id="pPlay" aria-label="Play" title="Play or pause">▶</button>
+    <button id="pFwd" aria-label="Forward 15 seconds" title="Forward 15 seconds">+15<span> sec</span></button>
+    <span id="pTime">0:00</span>
+    <input id="pSeek" type="range" min="0" max="1000" value="0" aria-label="Place in the recording">
+    <span id="pDur">0:00</span>
+  </div>
+</div>
+<div id="toast" hidden role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">This library needs JavaScript turned on in your browser.</p></noscript>
+<script src="search.js?v=2026-12-08T124136"></script>
+<script src="app.js?v=2026-12-08T124136"></script>
+</body>
+</html>
